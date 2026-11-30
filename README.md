@@ -12,3 +12,6 @@ Nexora – ein Webbrowser für Windows mit Neon-Design, geschrieben in Rust (Web
 Installation: Nexora-Setup-1.5.2.exe herunterladen und starten.
 Die Datei ist nicht signiert, deshalb kann Windows eine Warnung anzeigen.
 Benötigt Windows 10 oder 11 (64 Bit) und Microsoft Edge WebView2.
+
+
+![Uploading Nexora.png…]()
