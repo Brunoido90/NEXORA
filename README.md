@@ -5,7 +5,6 @@ A fast, private web browser for Windows, written in Rust.
 Built-in ad and tracker blocking · HTTPS-only · 20 languages · No data kept after you close it
 
 
-
 Overview
 
 Nexora is a lightweight Windows browser that puts privacy first without asking you to configure anything. It renders pages with Microsoft WebView2 and does everything else itself: tabs, bookmarks, history, downloads, extensions, and its own ad and tracker blocker, Nexora Shield. The core is written in Rust with no third-party dependencies and is covered by unit tests.
@@ -25,6 +24,7 @@ Tracking parameters removed from addresses (fbclid, gclid, utm_* and more).
 Global Privacy Control and Do Not Track signals, and fewer device details exposed to pages.
 Cookies, cache and site data deleted when Nexora closes.
 Padlock and warning indicator in the address bar.
+Pop-up protection: a page can open a new tab or window only right after you clicked or pressed a key, and only one per action. Unrequested pop-ups are blocked and you are told.
 Panic key (Ctrl+Shift+X): closes private tabs and hides the window.
 Pages can only send harmless commands to the browser; privileged actions are protected by per-session tokens.
 
@@ -34,7 +34,7 @@ Browsing
 Pinned tabs, colour-coded tab groups, tab search, private tabs, reopen closed tab.
 Bookmarks bar with folders, drag and drop, a right-click menu, and import from other browsers.
 Reader view, find in page, zoom, print, view source, full screen and developer tools.
-Chrome extensions from the Chrome Web Store (experimental), with a toolbar to show or hide them.
+Chrome extensions from the Chrome Web Store (experimental), plus a built-in list of recommended open-source extensions you can install with one click.
 Download manager, history and a start page with your favourites.
 Languages
 
@@ -43,7 +43,7 @@ Nexora starts in the language you chose in the installer, or in your Windows lan
 English · Deutsch · Français · Italiano · Español · Português · Nederlands · Polski · Čeština · Svenska · Dansk · Suomi · Română · Magyar · Ελληνικά · Türkçe · Русский · Українська · 日本語 · 한국어 · 简体中文
 
 Download and install
-Open the Releases page and download Nexora-Setup-1.14.2.exe.
+Open the Releases page and download Nexora-Setup-1.16.1.exe.
 Run the installer and choose your language.
 Start Nexora from the Start menu.
 
@@ -80,5 +80,6 @@ With HTTPS-only on, sites that work only over http:// do not load unless you add
 Ads served from a site's own domain, some video ads and anti-adblock pages can still get through.
 Extension support is experimental; not every Chrome extension works with WebView2.
 Right-to-left languages are not available yet.
+
 
 <img width="1919" height="1030" alt="Nexora" src="https://github.com/user-attachments/assets/bff019b0-778d-4345-988c-8283b49693ec" />
