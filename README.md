@@ -106,4 +106,6 @@ The program is created as `target\release\nexora.exe`. A Windows target and the 
 
 
 
-<img width="1919" height="1030" alt="Nexora" src="https://github.com/user-attachments/assets/bff019b0-778d-4345-988c-8283b49693ec" />
+
+<img width="1919" height="1029" alt="Screenshot 2026-12-09 132002" src="https://github.com/user-attachments/assets/7aea80c3-3553-434a-a1c0-20f30fa615c4" />
+
