@@ -103,13 +103,7 @@ The program is created as `target\release\nexora.exe`. A Windows target and the 
 - Extension support is experimental; not every Chrome extension works with WebView2.
 - Right-to-left languages are not available yet.
 
-## Contributing
 
-Issues and pull requests are welcome. Please open an issue first for larger changes.
-
-## License
-
-© 2026 Your Name. Add your license here, for example MIT.
 
 
 <img width="1919" height="1030" alt="Nexora" src="https://github.com/user-attachments/assets/bff019b0-778d-4345-988c-8283b49693ec" />
