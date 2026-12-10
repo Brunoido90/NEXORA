@@ -1,13 +1,15 @@
 
 
 
+<div align="center">
+
 # Nexora
 
 **A fast, private web browser for Windows, written in Rust.**
 
 Built-in ad and tracker blocking · HTTPS-only · 20 languages · No data kept after you close it
 
-
+</div>
 
 ---
 
@@ -59,7 +61,7 @@ English · Deutsch · Français · Italiano · Español · Português · Nederla
 
 ## Download and install
 
-1. Open the **Releases** page and download `Nexora-Setup-1.26.2.exe`.
+1. Open the **Releases** page and download `Nexora-Setup-1.27.0.exe`.
 2. Run the installer and choose your language.
 3. Start Nexora from the Start menu.
 
@@ -117,6 +119,7 @@ The program is created as `target\release\nexora.exe`. A Windows target and the 
 - Ads served from a site's own domain, some video ads and anti-adblock pages can still get through.
 - Extension support is experimental; not every Chrome extension works with WebView2.
 - Right-to-left languages are not available yet.
+
 
 
 
