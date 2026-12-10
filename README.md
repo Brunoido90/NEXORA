@@ -1,9 +1,13 @@
 
+
+
 # Nexora
 
 **A fast, private web browser for Windows, written in Rust.**
 
 Built-in ad and tracker blocking · HTTPS-only · 20 languages · No data kept after you close it
+
+
 
 ---
 
@@ -55,11 +59,22 @@ English · Deutsch · Français · Italiano · Español · Português · Nederla
 
 ## Download and install
 
-1. Open the **Releases** page and download `Nexora-Setup-1.23.0.exe`.
+1. Open the **Releases** page and download `Nexora-Setup-1.26.2.exe`.
 2. Run the installer and choose your language.
 3. Start Nexora from the Start menu.
 
 Nexora needs the Microsoft Edge WebView2 Runtime, which is included in current versions of Windows 10 and 11. The installer also lists Nexora under **Settings → Apps → Default apps**, so links and `.html` files can open in it.
+
+## macOS (preview)
+
+There is no ready-made Mac download yet. The source for macOS (11 or later, Apple Silicon and Intel) is provided as `Nexora-Mac-<version>.zip`. On a Mac, unzip it and run `bash mac/build-local.sh` in Terminal: it builds the app and a disk image (`Nexora-<version>.dmg`) that you open and drag onto Applications. See `mac/README-Mac.md`. An app you build yourself opens without the "unknown developer" warning. Because the app is not signed with a paid Apple certificate, open it the first time with a right-click, then **Open**.
+
+The Mac version uses the system WebKit engine, so it has fewer features than the Windows version:
+
+- The ad blocker works inside pages only; the request-level filter and the strict tracking prevention need WebView2.
+- Browser extensions are not available.
+- Shortcuts use the **Command** key instead of Ctrl.
+- The panic button, delete-on-exit, bookmarks, history, languages, offline game and the design are the same.
 
 ## Keyboard shortcuts
 
@@ -102,6 +117,8 @@ The program is created as `target\release\nexora.exe`. A Windows target and the 
 - Ads served from a site's own domain, some video ads and anti-adblock pages can still get through.
 - Extension support is experimental; not every Chrome extension works with WebView2.
 - Right-to-left languages are not available yet.
+
+
 
 
 
