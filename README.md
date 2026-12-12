@@ -61,7 +61,7 @@ English · Deutsch · Français · Italiano · Español · Português · Nederla
 
 ## Download and install
 
-1. Open the **Releases** page and download `Nexora-Setup-1.31.0.exe`.
+1. Open the **Releases** page and download `Nexora-Setup-1.32.2.exe`.
 2. Run the installer and choose your language.
 3. Start Nexora from the Start menu.
 
